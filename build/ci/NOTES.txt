@@ -1,0 +1,1 @@
+Place build or packaging scripts here if you add multi-stage pipelines, codegen steps, or security scanning (e.g., Trivy, Snyk).
